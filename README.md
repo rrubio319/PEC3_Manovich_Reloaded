@@ -8,8 +8,8 @@ Autor: Rubén Rubio Bolívar
 
 Fecha: 18-12-2026
 
-![Cultura Digital](https://miro.medium.com/max/1400/0*9PyyNvrO2PcD3KuU.png) 
-
+<img alt="Medio = Algoritmos + Estructura de Datos" src="https://github.com/user-attachments/assets/7fc7fac2-e827-412f-8966-d2f224afec88" />
+*Representación conceptual de la fórmula de Lev Manovich (2013): «Medio = algoritmos + una estructura de datos». Ilustración generada mediante IA (Gemini).*
 
 
 ## 1. Introducción
@@ -34,6 +34,9 @@ En conclusión, ISP-XR demuestra cómo el software transforma el propio quirófa
 
 ## 3. Redescubriendo la hibridación: Caso 2 *Pulse Room* (Rafael Lozano-Hemmer)
 
+<a href="https://www.youtube.com/watch?v=h1i7l1wnNCE" target="_blank"> <img width="1572" height="861" alt="Pulse Room" src="Pulse%20Room.jpg" /> </a>
+*Haz clic en la imagen para ver la exposición "Pulse Room".*
+
 La exposición que comentaré en estas líneas es un gran ejemplo de **hibridación**. El autor propone que el visitante participe mediante un sensor conectado a cientos de bombillas incandescentes instaladas a lo largo de toda la sala. Este sensor mide el ritmo cardíaco mediante un **electrocardiógrafo** y lo traduce al instante en el parpadeo de la bombilla más cercana y, a su vez, también emite un pulso sonoro de baja frecuencia. Cuando el visitante suelta el sensor, el registro asociado a su pulso cardíaco pasa a la siguiente bombilla, desplazando toda la secuencia hacia atrás hasta almacenar hasta 300 latidos al unísono. En esta instalación, la instrumentación biométrica, la iluminación arquitectónica, el arte sonoro y la visualización espacial del dato generan un cruce de medios que representa un claro ejemplo de hibridación que combina una **doble estrategia** (Manovich, 2013).
 En primer lugar, introduce una **nueva representación híbrida** utilizando una señal biológica invisible como es el pulso cardíaco y lo materializa en una señal lumínica en el entorno arquitectónico. En segundo lugar, genera una **nueva forma de interacción** al utilizar el propio cuerpo del espectador como dispositivo de entrada que altera la obra, desechando periféricos como el ratón o las pantallas.
 
@@ -51,9 +54,10 @@ Para finalizar, me gustaría aportar una última reflexión sobre cómo han evol
 ### Referencias y Bibliografía
 
 * Lozano-Hemmer, R. (2006). *Pulse Room* [Instalación interactiva]. https://www.lozano-hemmer.com/pulse_room.php
+* Lozano-Hemmer, R. (2008). *Pulse Room, Venice Biennale 2007* [Vídeo]. YouTube. https://www.youtube.com/watch?v=h1i7l1wnNCE
 * Manovich, L. (2013). *El software toma el mando* (Y. González, Trad.). UOC Press. (Obra original publicada en 2013).
-* Rayo-Seco System & Hospital Universitario La Paz. (s. f.). *ISP-XR: Planificación quirúrgica en realidad aumentada*.
+* Rayo-Seco System & Hospital Universitario La Paz. (s. f.). *ISP-XR: Planificación quirúrgica en realidad aumentada* [Vídeo]. Vimeo. https://player.vimeo.com/video/1182051313?badge=0&autopause=0&player_id=0&app_id=58479&background=1&autoplay=1&loop=1&muted=1
 
 ----
 
-Licencia: Material Creative Commons desarrollado bajo licencia CC BY-SA 4.0. Imágenes CC BY [Tubik studio](https://blog.tubikstudio.com/how-to-create-original-flat-illustrations-designers-tips/) 
+Licencia: Material Creative Commons desarrollado bajo licencia CC BY-SA 4.0. Ilustración de cabecera generada mediante IA (Gemini) para este recurso.
