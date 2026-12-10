@@ -53,11 +53,13 @@ Para finalizar, me gustaría aportar una última reflexión sobre cómo han evol
 
 ### Referencias y Bibliografía
 
+* Google. (2026). Gemini [Modelo de lenguaje de gran tamaño / Generador de imágenes]. https://gemini.google.com/
 * Lozano-Hemmer, R. (2006). *Pulse Room* [Instalación interactiva]. https://www.lozano-hemmer.com/pulse_room.php
 * Lozano-Hemmer, R. (2008). *Pulse Room, Venice Biennale 2007* [Vídeo]. YouTube. https://www.youtube.com/watch?v=h1i7l1wnNCE
 * Manovich, L. (2013). *El software toma el mando* (Y. González, Trad.). UOC Press. (Obra original publicada en 2013).
 * Rayo-Seco System & Hospital Universitario La Paz. (s. f.). *ISP-XR: Planificación quirúrgica en realidad aumentada* [Vídeo]. Vimeo. https://player.vimeo.com/video/1182051313?badge=0&autopause=0&player_id=0&app_id=58479&background=1&autoplay=1&loop=1&muted=1
 
 ----
+Nota sobre el uso de IA: En la elaboración de este ensayo se ha utilizado una herramienta de inteligencia artificial generativa (Gemini) como apoyo para la revisión ortográfica y estilística, la verificación de citas y la generación de la ilustración de cabecera.
 
 Licencia: Material Creative Commons desarrollado bajo licencia CC BY-SA 4.0. Ilustración de cabecera generada mediante IA (Gemini) para este recurso.
